@@ -1239,7 +1239,7 @@ a.contact-card:hover {
 }
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 24px;
 }
 .project-card {
@@ -1327,7 +1327,7 @@ a.contact-card:hover {
 
 @media (min-width: 769px) and (max-width: 992px) {
     .projects-grid { grid-template-columns: repeat(2, 1fr); max-width: none; }
-    .projects-grid .project-card:last-child { grid-column: 1 / -1; max-width: 480px; margin: 0 auto; }
+    
 }
 
 /* ================================================
